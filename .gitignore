@@ -28,3 +28,6 @@ node_modules/
 
 # Scratch de execução do workflow subagent-driven-development (briefs/reports/diffs)
 .superpowers/
+
+# Docs internos de planejamento (specs/plans do método) — não expor publicamente
+docs/superpowers/
