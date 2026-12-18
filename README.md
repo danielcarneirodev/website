@@ -1,6 +1,6 @@
-# Dev Raro
+# dev start
 
-Landing page oficial do **Dev Raro**, programa de mentoria individual criado
+Landing page oficial do **dev start**, programa de mentoria individual criado
 por mim, Daniel Carneiro, para ajudar iniciantes em tecnologia a conquistarem
 sua primeira vaga em TI com direção clara em vez de tentativa e erro.
 
@@ -12,13 +12,13 @@ aplicada ao desenvolvimento. Antes disso, passei por Banco Safra e Santander.
 Também sou mentor voluntário na ONG Pulse Mais, ajudando jovens de baixa renda
 a entrarem no mercado de TI.
 
-## Sobre o Dev Raro
+## Sobre o dev start
 
-O Dev Raro aplica o **Método NORT 90**: um plano estruturado em até 90 dias,
+O dev start aplica o **Método N.O.R.T. 90**: um plano estruturado em até 90 dias,
 com acompanhamento individual comigo por 6 meses, para quem está perdido entre
 tutoriais e não sabe por onde começar. O foco é um só — a primeira vaga.
 
-Saiba mais em [danielcarneiro.dev](https://danielcarneirodev.github.io/website/).
+Saiba mais na [página oficial](https://danielcarneirodev.github.io/website/).
 
 ## Contato
 

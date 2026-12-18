@@ -1,5 +1,5 @@
 /**
- * Dev Raro — interações da landing page.
+ * dev start — interações da landing page.
  * Sem dependências. Cada bloco é independente e falha em silêncio se o
  * elemento correspondente não existir na página.
  */
