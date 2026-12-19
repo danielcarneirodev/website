@@ -1,0 +1,17 @@
+# dev start | Primeira vaga em TI
+
+> Mentoria individual de Daniel Carneiro para quem está começando em tecnologia ou se preparando para buscar a primeira vaga em TI.
+
+O programa usa o Método N.O.R.T. 90 para orientar o plano e a execução nos primeiros 90 dias. A página descreve seis meses de acompanhamento individual. O programa não garante contratação.
+
+## Programa
+
+- [Página oficial](https://danielcarneirodev.github.io/website/): para quem é o programa e como funciona.
+- [Método N.O.R.T. 90](https://danielcarneirodev.github.io/website/#metodo): os quatro pilares e a trilha de execução.
+- [O que está incluído](https://danielcarneirodev.github.io/website/#incluso): informações sobre o acompanhamento.
+- [Perguntas frequentes](https://danielcarneirodev.github.io/website/#faq): respostas sobre o programa.
+- [Inscrição](https://danielcarneirodev.github.io/website/#inscricao): próximo passo para quem tem interesse.
+
+## Optional
+
+- [Política de Privacidade](https://danielcarneirodev.github.io/website/privacidade.html): tratamento de dados pessoais no site.
